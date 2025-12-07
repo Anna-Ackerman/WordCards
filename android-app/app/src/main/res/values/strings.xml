@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">WordCards</string>
+    <string name="login">Вхід</string>
+    <string name="register">Реєстрація</string>
+    <string name="email">Email</string>
+    <string name="password">Пароль</string>
+    <string name="categories">Розділи</string>
+    <string name="learned_words">Вивчені слова</string>
+    <string name="settings">Налаштування</string>
+    <string name="add_category">Додати розділ</string>
+    <string name="add_word">Додати слово</string>
+    <string name="logout">Вийти</string>
+</resources>
